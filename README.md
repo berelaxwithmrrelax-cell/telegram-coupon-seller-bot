@@ -1,6 +1,10 @@
 # Telegram Coupon Selling Bot
 
-A Python Telegram bot for selling digital coupon codes with SQLite inventory tracking, payment reference verification, and instant automated code delivery on admin approval.
+[![Tests](https://github.com/berelaxwithmrrelax-cell/telegram-coupon-seller-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/berelaxwithmrrelax-cell/telegram-coupon-seller-bot/actions/workflows/ci.yml)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+A Python Telegram bot (`aiogram` + `SQLite`) for selling digital coupon codes with stock tracking, payment reference verification, and instant atomic code delivery on admin approval.
 
 ## Features
 - Browse active coupons and live stock counts (`/coupons`)
@@ -24,5 +28,5 @@ A Python Telegram bot for selling digital coupon codes with SQLite inventory tra
    ```
 4. Run unit tests:
    ```bash
-   python -m unittest discover -s tests
+   python -m unittest discover -s tests -v
    ```
